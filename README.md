@@ -43,6 +43,4 @@ CI/CD Readiness
 The framework supports headless execution, parallel runs, cross-browser testing, and artifact collection, making it suitable for CI/CD pipelines.
 Author
 Mustafa
-Senior Quality Engineer
-Specializing in Playwright automation, enterprise testing, and regulated systems.
-<img width="432" height="641" alt="image" src="https://github.com/user-attachments/assets/c7cc658b-fc9f-4b46-8b94-5834d9f7bca2" />
+Senior Quality EngineerSpecializing in Playwright automation, enterprise testing, and regulated systems.
