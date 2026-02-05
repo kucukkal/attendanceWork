@@ -1,0 +1,16 @@
+{
+  "courses": [
+    { "CourseName": "Art 4 E1 VA - Banks", "Duration": 20, "Date": "All" },
+    { "CourseName": "ELA 4 E2 VA - Vaughn", "Duration": 60, "Date": "All" },
+    { "CourseName": "Health 4 ED VA - Osborne", "Duration": 20, "Date": "All" },
+    { "CourseName": "K12 Skills Arcade ELA 4 - Frentress", "Duration": 20, "Date": "All" },
+    { "CourseName": "K12 Skills Arcade Math 4 - Naulty", "Duration": 20, "Date": "All" },
+    { "CourseName": "Math 4 E2 VA - Naulty", "Duration": 60, "Date": "All" },
+    { "CourseName": "Math 4 E2 VA - Naulty", "Duration": 60, "Date": "All" },
+    { "CourseName": "Music 4 ED - Holley Lester", "Duration": 20, "Date": "All" },
+    { "CourseName": "Physical Education 4 ED VA - Osborne", "Duration": 20, "Date": "All" },
+    { "CourseName": "Reading 4 VA - Vaughn", "Duration": 60, "Date": "All" },
+    { "CourseName": "Science 4 VA - Naulty", "Duration": 60, "Date": "Even" },
+    { "CourseName": "Virginia Studies E2D - Naulty", "Duration": 60, "Date": "Odd" }
+  ]
+}
